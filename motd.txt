@@ -1,1 +1,16 @@
-hi welcome to boolonx capuchin v1 copy
+<size=24>hi welcome to cabuchin</size>
+<size=15>some people don't know that code 1 has a 100 player limit...</size>
+<size=6></size>
+version 4:
+<size=14>- added punch mod (testing)
+- new photon networking system
+- fixed colors
+- body rotation is like gst (golds spooky terror) now
+- broke cosmetics
+- fixed playfab + purchasing stuff. mind the sign in shop</size>
+
+<i>please understand that everything here is in its very early stages and will be subject to change overtime</i>
+
+<size=16>thanks for playing my game! if you would like to connect with my community,
+<b>join the discord server</b> to the right of the rules board in here. have fun!</size>
+- boolonx
