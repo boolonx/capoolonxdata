@@ -1,3 +1,4 @@
 boolonx - made this capuchin copy, as well as the ripped project
-duttbust - creator of capuchin
-galaxy cat - a lot of the music/melodies used here
+duttbust - creator of capuchin (v1)
+galaxy cat, data - music
+nox games - help with script decompilation
